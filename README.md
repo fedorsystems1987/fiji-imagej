@@ -123,3 +123,4 @@ Yes, Fiji is self-contained. Move the whole Fiji.app folder, but update any shor
 Fiji is distributed by the Fiji project and bundles ImageJ, maintained by the ImageJ project at the National Institutes of Health. Windows is a trademark of Microsoft Corporation. Plugin behavior, file format support, and menu paths may differ slightly between Fiji releases and update sites.
 
 <!-- m:a44bd48c3f -->
+
